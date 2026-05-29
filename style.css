@@ -1,0 +1,57 @@
+body{
+
+    background:#121212;
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+
+    font-family:Arial;
+
+}
+
+.container{
+
+    background:#1f1f1f;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    width:300px;
+
+}
+
+h1{
+
+    margin-bottom:30px;
+
+}
+
+h2{
+
+    color:#00ff99;
+
+    margin-bottom:30px;
+
+}
+
+button{
+
+    background:#00ff99;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+}
